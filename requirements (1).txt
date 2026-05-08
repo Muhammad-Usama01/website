@@ -1,0 +1,19 @@
+customtkinter>=5.2.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+Pillow>=10.0.0
+lxml>=4.9.0
+openai>=1.0.0
+
+# ── Video recording (optional but recommended) ──────────────────
+# For best-quality MP4 recording (headless Chrome scrolling screenshots):
+selenium>=4.0.0
+webdriver-manager>=4.0.0
+
+# For MP4 encoding (preferred over GIF):
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# If selenium/Chrome is unavailable, the recorder falls back to
+# a Pillow-based renderer and saves an animated GIF instead.
+# No extra install needed for the fallback — Pillow is already required above.
